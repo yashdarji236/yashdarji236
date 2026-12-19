@@ -165,17 +165,25 @@ mindmap
       Three.js
 ```
  
-## ◆ Learning Roadmap
  
+## ◆ Learning Roadmap
+
 ```mermaid
-timeline
-    title Currently learning, next up
-    Now : Advanced AI / ML
-        : Cloud Architecture
-    Next : WebGL & Shaders
-        : Real-time systems at scale
-    Goal : Ship AI-integrated products
-        : Contribute to open source
+gantt
+    title Learning Roadmap 2026-2027
+    dateFormat YYYY-MM-DD
+    axisFormat %b '%y
+    section 🤖 AI / ML
+    Python ML foundations        :done,   ml1, 2026-09-01, 2026-12-31
+    Deep learning                :active, ml2, 2027-01-01, 2027-04-30
+    Ship an AI-integrated app    :        ml3, 2027-05-01, 2027-08-31
+    section ☁️ Cloud
+    AWS core services            :active, c1, 2026-11-01, 2027-02-28
+    Docker + CI/CD pipelines     :        c2, 2027-03-01, 2027-05-31
+    Cloud architecture           :        c3, 2027-06-01, 2027-09-30
+    section 🧊 3D Web
+    Three.js deep dive           :active, t1, 2026-12-01, 2027-03-31
+    WebGL and shaders            :        t2, 2027-04-01, 2027-07-31
 ```
  
 ---
