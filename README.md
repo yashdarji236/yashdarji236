@@ -71,11 +71,11 @@ pie showData title Where my learning & building time goes
 ```
  
 ## ◆ Proficiency by Technology
- 
+
 ```mermaid
-xychart-beta
+xychart-beta horizontal
     title "Proficiency by technology (self-assessed)"
-    x-axis [TypeScript, React, "Node.js", MongoDB, Python, Docker, AWS, "Three.js"]
+    x-axis ["TypeScript", "React", "Node.js", "MongoDB", "Python", "Docker", "AWS", "Three.js"]
     y-axis "Level (0-100)" 0 --> 100
     bar [90, 90, 85, 80, 70, 70, 60, 60]
 ```
