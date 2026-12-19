@@ -71,17 +71,14 @@ pie showData title Where my learning & building time goes
 ```
  
 ## ◆ Proficiency by Technology
-
-| Area | Technology | Level | |
-|:--|:--|:--|--:|
-| **Frontend** | TypeScript | `██████████████████░░` | 90% |
-| | React | `██████████████████░░` | 90% |
-| **Backend** | Node.js / Express | `█████████████████░░░` | 85% |
-| | MongoDB | `████████████████░░░░` | 80% |
-| **AI / Data** | Python | `██████████████░░░░░░` | 70% |
-| **DevOps** | Docker | `██████████████░░░░░░` | 70% |
-| | AWS | `████████████░░░░░░░░` | 60% |
-| **3D Web** | Three.js | `████████████░░░░░░░░` | 60% |
+ 
+```mermaid
+xychart-beta
+    title "Proficiency by technology (self-assessed)"
+    x-axis [TypeScript, React, "Node.js", MongoDB, Python, Docker, AWS, "Three.js"]
+    y-axis "Level (0-100)" 0 --> 100
+    bar [90, 90, 85, 80, 70, 70, 60, 60]
+```
  
 ## ◆ Skill Map: Mastery vs. Growth
  
