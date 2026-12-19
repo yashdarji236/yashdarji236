@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/yashdarji236/yashdarji236/main/assets/footer.svg" width="100%" alt="Footer quote"/>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0b1020,50:14183a,100:00d9ff&height=260&section=header&text=Yash%20Darji&fontSize=64&fontColor=ffffff&fontAlignY=40&desc=AI-Powered%20MERN%20Developer&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="Yash Darji"/>
  
 <br/>
  
