@@ -243,7 +243,13 @@ I'm open to **open-source collaboration** and interesting full-stack / AI projec
  
 <br/><br/>
  
-<img src="./assets/footer.svg" width="100%" alt="First, solve the problem. Then, write the code."/>
+<br/>
+
+<i>"First, solve the problem. Then, write the code."</i> — John Johnson
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:00d9ff,50:14183a,100:0b1020&height=120&section=footer" width="100%" alt="footer"/>
  
 </div>
  
