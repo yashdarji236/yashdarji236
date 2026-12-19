@@ -223,7 +223,7 @@ gantt
  
 <br/>
  
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashdarji236&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="activity graph"/>
+<img src="https://ghchart.rshah.org/00d9ff/yashdarji236" width="100%" alt="Contribution calendar"/>
  
 </div>
  
