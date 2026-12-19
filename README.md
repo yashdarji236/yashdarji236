@@ -1,5 +1,4 @@
 <div align="center">
- 
 <img src="https://raw.githubusercontent.com/yashdarji236/yashdarji236/main/assets/skills-radar.svg" width="520" alt="Skills radar"/>
  
 <br/>
