@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="./assets/header.svg" width="100%" alt="Yash Darji - AI-Powered MERN Developer"/>
+<img src="https://raw.githubusercontent.com/yashdarji236/yashdarji236/main/assets/header.svg" width="100%" alt="Yash Darji - AI-Powered MERN Developer"/>
  
 <br/>
  
