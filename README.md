@@ -53,9 +53,9 @@ const yash: Developer = {
 ---
  
 ## ◆ Skills Radar
- 
+
 <div align="center">
-  <img src="./assets/skills-radar.svg" width="520" alt="Skills radar: Frontend 90, Backend 85, Databases 80, DevOps 70, AI/ML 65, 3D/WebGL 60"/>
+  <img src="https://quickchart.io/chart?bkg=%230b1020&w=520&h=460&c=%7Btype:%27radar%27,data:%7Blabels:%5B%27Frontend%27,%27Backend%27,%27Databases%27,%27DevOps%27,%27AI%2FML%27,%273D%2FWebGL%27%5D,datasets:%5B%7Bdata:%5B90,85,80,70,65,60%5D,backgroundColor:%27rgba(0,217,255,0.25)%27,borderColor:%27%2300d9ff%27,borderWidth:3,pointBackgroundColor:%27%238b5cf6%27,pointRadius:5%7D%5D%7D,options:%7Blegend:%7Bdisplay:false%7D,scale:%7Bticks:%7BbeginAtZero:true,max:100,stepSize:25,display:false%7D,pointLabels:%7BfontColor:%27%23e2e8f0%27,fontSize:16%7D,gridLines:%7Bcolor:%27%23334155%27%7D,angleLines:%7Bcolor:%27%23334155%27%7D%7D%7D%7D" width="480" alt="Skills radar"/>
 </div>
  
 ---
